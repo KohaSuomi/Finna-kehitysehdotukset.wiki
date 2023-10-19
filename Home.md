@@ -6,3 +6,5 @@ Finnaan liittyvien kehitysehdotusten käytännöt
 4. Vastuutettu henkilö on yhteydessä Finna-toimistoon ja pitää GitHubin tiketin ajantasalla.
 5. Jos ehdotus vaatii (Finna-toimiston mukaan) toimia Koha-Suomelta, vastuuhenkilö tuo asian esille pääkäyttäjäpalaverissa, josta se viedään Koha-Suomen asiantuntijaryhmään.
 6. Jos menee Koha-Suomen muutoksena, noudatetaan sitten normaalia kehitysehdotuskäytäntöä.
+
+Jos tarve on olemassa olevan toiminnon käyttöönottoa tai virheenkorjausta, kukin kimppa voi hoitaa sen itsenäisesti ilmen kehitysehdotusta.
