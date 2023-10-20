@@ -4,18 +4,19 @@
 * Yleisissä kirjastoissa Celian Daisy-äänikirjat ovat yleensä varattavissa verkkokirjastossa. Samaan aikaan niitä saavat lainata vain lukemisesteiset. Käytännössä ei kirjastoissa pystytä valvomaan, ketkä niitä esim. automaateilla lainaavat, mutta tämä on ollut Celia-kirjastolle ok, kunhan niissä selvästi lukee, että ovat vain lukemisesteisille. Varattavuuden myötä tämä sama pitäisi olla selkeästi nähtävillä myös verkkokirjastossa eli Finnassa.
 Tärkeää on, että tieto olisi nähtävillä heti hakutuloslistalla, koska siitä voi jo tehdä varauksen, jolloin asiaks ei välttämättä edes käy teoksen tarkemmissa tiedoissa.
 Monet kirjastot ovat ratkaisseet asian niin, että Daisy-äänikirjojen tietueen alanimekkeenä on teksti _Daisy-äänikirja vain lukemisesteisille_. Näin tieto on helposti asiakkaan nähtävillä. Ongelma on, että se on luettelointisääntöjen vastainen eikä ainakaan Melindaan saa tällaista luettelointia päätyä. Toinen ongelma on, että Finna.fi-näkymään päätyy sama teos eri tavoilla luetteloituna.
+  * Ratkaisuvaihtoehdot:
+    * Merkitään teksti edelleen alanimekkeeksi ja pidetään huolta, ettei nämä luetteloinnit päädy tätistä Melindaan. Eikä välitetä Finna.fi-näkymän monista tietueista (niitä lienee joka tapauksessa muidenkin aineistojen kohdalla).
+    * Finnan hakutuloslistaan pitää lisätä nimekkeen alapuolella olevaan tilaan marc-kenttä, joka sisältää tekstin _Daisy-äänikirja vain lukemisesteisille_. Tuleeko tämä teksti sitten kenttään 532, 506, 341 vai joku muu on erikseen päätettävä asia.
+    * 532 - HUOMAUTUS SAAVUTETTAVUUDESTA
+    * 506 - HUOMAUTUS PÄÄSYRAJOITUKSISTA
+    * 341 - SAAVUTETTAVUUSSISÄLTÖ
+    * (4.5.2021)
+    * Keskustellaan vaihtoehdoista Finna-toimiston kanssa.
 
-Ratkaisuvaihtoehdot:
-1. Merkitään teksti edelleen alanimekkeeksi ja pidetään huolta, ettei nämä luetteloinnit päädy tätistä Melindaan. Eikä välitetä Finna.fi-näkymän monista tietueista (niitä lienee joka tapauksessa muidenkin aineistojen kohdalla).
-2. Finnan hakutuloslistaan pitää lisätä nimekkeen alapuolella olevaan tilaan marc-kenttä, joka sisältää tekstin _Daisy-äänikirja vain lukemisesteisille_. Tuleeko tämä teksti sitten kenttään 532, 506, 341 vai joku muu on erikseen päätettävä asia.
-  * 532 - HUOMAUTUS SAAVUTETTAVUUDESTA
-  * 506 - HUOMAUTUS PÄÄSYRAJOITUKSISTA
-  * 341 - SAAVUTETTAVUUSSISÄLTÖ
-  * (4.5.2021)
-  * Keskustellaan vaihtoehdoista Finna-toimiston kanssa.
 * varauksen voisi perua netissä kun se on noudettavana, jotta välttyisi euron maksulta. Tuli mieleen, että kirjaston henkilökunnan pitäisi saada tuohon liittyen jotenkin tieto varauksen noutohyllystä poistamista ja käsittelyä varten. Asiakkaalle on kerrottu, että noudettavana olevan varauksen perumisesta voi ilmoittaa kirjastoon. Mutta olisihan tuo ehdotettu ihan kätevä ja asiakkaan omatoimisuutta lisäävä ominaisuus. (Katri 23.2.2021)
   * mistä lähtisi ilmoitus henkilökunnalle? Finnasta? Mihin osoitteeseen viesti lähtisi?
   * onko kirjastoja/kimppoja, jossa noutamattoman varauksen maksu halutaan silti periä?
+
 * asiakkaalle mahdollisuus valita/päivittää Finnassa Kohan Ilmoitusten kieli -kentän arvo. (Katri 15.5.2020)
   * kulkeeko tieto rajapinnassa? Kysymys Koha-Suomen kehittäjille. -> Kulkee, tieto on asiakkaan tiedoissa borrowers-taulussa ja kulkee restissäkin.
   * 8.10.2021 Kansalliskirjasto selvittelee
