@@ -65,6 +65,7 @@ Käsittelyhistoria:
     !finna_viestit.png!
   * Tämä on menossa eteenpäin. Varmistettava, että REST-rajapinnasta saadaan kaikki tarvittava tieto lähetettyä. #
   * 8.10.2021 Toimii uudemmassa Kohan RESTissä. Testataan uudemmassa versiossa.
+  * Huomautus 20.10.2023: Tämä toimii tuotannossa.
 
 * Tiedonhaussa hyllypaikka ja kokoelma näkyviin jokaisen niteen kohdalle, vaikka niteillä olisi vain yksi hyllypaikka.
   * Päivityksessa on korjattu, että jos samassa kirjastossa on useammassa hyllypaikassa niteitä, näkyvät hyllypaikat nidekohtaisesti. Olisi kuitenkin parempi, jos tämä hyllypaikka tieto näkyisi aina kaikissa tapauksissa jokaisen niteen kohdalla erikseen.
