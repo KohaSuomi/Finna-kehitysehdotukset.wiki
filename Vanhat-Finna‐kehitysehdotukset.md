@@ -50,12 +50,10 @@ Käsittelyhistoria:
   * Kansalliskirjastolta kirjoittivat edelleen: "Laajennettu aineistotyyppi on käytössä myös Finna.fi:ssä, joten meidän pitää miettiä mitä otetaan mukaan myös sen näkökulmasta: käytännössä kaikki laajennettuun aineistotyyppiin tehdyt muutokset koskevat myös sitä. Muistaakseni opinnäytteissä saattoi olla esim. taidekorkeakouluissa sellaista aineistoa, jota ei tuonne kirjoihin kannattanut ottaa mukaan, ja niiden poissulkemisessa oli vielä jotain haasteita. Myöskin esim. kandi-tason töiden ottaminen mukaan kirjoihin puhututti jonkin verran, kaikille hakijoilla nämä eivät ehkä vertaudu kirjoihin. Maisteri-tason työt olivat myös hiukan siinä rajoilla. Ehkä tämän voisi ottaa ensi sektoritapaamiseen vähän laajemmin keskusteluun. Nyt kun tuo laajennos on saatu toteutettua, niin kirjastojen puolella on varmaan vähän helpompi ottaa kantaa myös itse toteutukseen. Olisiko teillä jotain ehdotuksia omasta puolestanne, mitä mieluusti haluaisitte vielä mukaan tuolta opinnäytteistä tuonne kirjoihin? Ehkäpä ne pystyisi erottamaan tuolta muuten kuin vain aineistotyypin perusteella?"
 
 
-* *Lainahistorian järjestäminen nimekkeen, tekijän ja aineistotyypin mukaan.*
+* Lainahistorian järjestäminen nimekkeen, tekijän ja aineistotyypin mukaan.
   * Tämä on erittäin tärkeä ominaisuus kotipalvelua tekeville. Nyt voi järjestää vain lainaus-, palautus- tai eräpäivän mukaan.
-  * Rajapinnan pitäisi pystyä tekemään järjestäminen, jotta se toimisi Finnassa (Finna kysyy sivu kerrallaan tietoja, jolloin järjestäminen ei onnistu). REST #
-<pre>
-Koha-yhteisön uudessa versiossa on rajapinnan sivutus _page ja sorttaus _order_by query parametrilla
-</pre>
+  * Rajapinnan pitäisi pystyä tekemään järjestäminen, jotta se toimisi Finnassa (Finna kysyy sivu kerrallaan tietoja, jolloin järjestäminen ei onnistu).  REST #
+  * <pre>Koha-yhteisön uudessa versiossa on rajapinnan sivutus _page ja sorttaus _order_by query parametrilla</pre>
   * Uusi Koha-versio?
   * 8.10.2021 Testataan uudessa versiossa
 
