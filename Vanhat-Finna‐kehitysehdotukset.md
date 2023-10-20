@@ -39,7 +39,7 @@ Käsittelyhistoria:
 * Faseteilla pitää voida rajata ja tarkassa haussa hakea myös Kohan kokoelman (ccode), hyllytarkenteen (sub_location) -ja genren (genre)- mukaan.* Suluissa Kohan items-taulun sarakkeiden nimet.
   * Tähän kaivataan käyttökuvauksia, jotta voidaan päättää paremmmin/helpommin, miten ne saisi nykyisten fasettien sekaan. #
 
-* Opinnäytteet pois aineistotyyppifasetista*
+* Opinnäytteet pois aineistotyyppifasetista
   * Opinnäytteet-fasetti on yleisten kirjastojen kannalta turha ja suorastaan haitallinen, koska esim. kirja-rajaus poistaa hakutuloksesta opinnäytteet. Opinnäytteiden ei pitäisi olla aineistotasoinen fasetti. Opinnäytteiden aineistotyyppi tulee määräytyä fyysisen olemuksen perusteella: kirja, ekirja.
   * Aiheesta on keskusteltu myös Kansalliskirjaston foorumeilla. Ehdotuksena on ollut, että opinnäytteistä tehtäisi oma fasetti ja ne poistuisivat aineistotyypeistä. Olisivat aineistotyyppeinä sitten kirjoja tai e-kirjoja. Koha-Suomi kannattaa tätä ajatusta.
   * https://jira.kansalliskirjasto.fi/browse/ALLI-2847
