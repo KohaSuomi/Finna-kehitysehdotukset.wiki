@@ -34,7 +34,7 @@ Käsittelyhistoria:
   * Kansalliskirjastolla pohdinnan alla, miten pystyisi toteuttamaan. Tunnistettu isoksi jutuksi ja aiheuttaa asiakkaille käytettävyysongelmia. #
   * Tähän liittyy myös se, että vanhemmalla ei ole oikeutta nähdä tietyn ikäisen lapsen lainoja. #
   * 8.10.2021: Finna-toimisto vie käytettävyysarviointiin.
-* tiketti GitHubissa: https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/13
+  * tiketti GitHubissa: https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/13
 
 * Faseteilla pitää voida rajata ja tarkassa haussa hakea myös Kohan kokoelman (ccode), hyllytarkenteen (sub_location) -ja genren (genre)- mukaan.* Suluissa Kohan items-taulun sarakkeiden nimet.
   * Tähän kaivataan käyttökuvauksia, jotta voidaan päättää paremmmin/helpommin, miten ne saisi nykyisten fasettien sekaan. #
