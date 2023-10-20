@@ -50,6 +50,7 @@ Ehdotus: Huutomerkki näkyy vain silloin, kun asiakkaan maksujen määrä on suu
 
 * Finnan Omat tili | Varaukset sivulle tarvitaan varaustunnus 8.2.2022
   * Asiakas kun noutaa varausta ja katsoo Finnan varauset-sivulta, olisi hyödyllistä, että varaustunnuksen näkisi siitä. Omat tiedot -osiossa se on kovin piilossa.
+* Tästä on tiketti https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/8
 
 * Varauksen tehtyään voisi nähdä vielä yhteenvedon siitä, mihin varaus on tehty ja mihin kirjastoon nouto on tilattu. Yhteenveto voisi näkyä popup-ikkunassa, jossa muutenkin lukee ”Varauspyyntö onnistui” + linkki varauksiin. Tämä voisi auttaa asiakkaita tarkistamaan vielä sen, että varaus on varmasti tehty siihen kirjastoon, josta haluavat aineiston noutaa. (Vaski 14.3.2022)
 
