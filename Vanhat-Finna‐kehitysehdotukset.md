@@ -56,6 +56,7 @@ Käsittelyhistoria:
   * <pre>Koha-yhteisön uudessa versiossa on rajapinnan sivutus _page ja sorttaus _order_by query parametrilla</pre>
   * Uusi Koha-versio?
   * 8.10.2021 Testataan uudessa versiossa
+  * tiketti GitHubissa: https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/14
 
 * Kohassa asiakkaille tallennetut viestit (messages) näkymään asiakkaalle myös Finnassa esim. Omat tiedot –välilehdellä.
   * Viesti-toimintoa käytetään erilaisiin tiedotteisiin kuten ”kortti jäänyt kirjastoon” ja ”sähköpostiosoite väärä”.
