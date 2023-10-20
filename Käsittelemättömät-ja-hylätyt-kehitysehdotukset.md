@@ -33,7 +33,7 @@ Vaskissa on punaiseen rastiin liittyen selventävänä tietona ’Lähin eräpä
 
 * Finnassa näkyy asiakkaan maksamattomat maksut punaisella huutomerkillä oikealla ylhäällä kirjautumistiedoissa ja oman tilin valikossa. Huutomerkki näkyy vaikka maksettavaa olisi vain 10 senttiä. Asiakas ei kuitenkaan voi maksaa verkkomaksuna näin pieniä summia eikä kirjastoissa haluta, että pieniä summia maksetaan myöskään tiskillä.
 Ehdotus: Huutomerkki näkyy vain silloin, kun asiakkaan maksujen määrä on suurempi tai yhtäsuuri kuin minimisumma, jonka verkkomaksuna voi maksaa.
-!finna_maksut.png!
+![finna_maksut](https://github.com/KohaSuomi/Finna-kehitysehdotukset/assets/33121325/ada081e9-80ba-4cdb-8107-a3ba7b21bd82)
   * 8.10.2021 Huutomerkki poistunut käytöstä. Ei tarvita tätä enää.
 
 
@@ -112,4 +112,5 @@ OUTIssa tuli asiakkaalta toive, että lainahistoriasta voisi poistaa yksittäisi
 Asiakaspalaute: ”Hei, kirjastokortin voimassaoloajan päättymisestä tiedottavasta sähköpostista puuttuu kirjastokortin numero. Kun perheessä on alaikäisiä huollettavia ja kaikki kirjastosta tuleva sähköposti ohjattu huoltajan sähköpostiosoitteeseen, olisi oleellista tietää kenen kortti on vanhenemassa…”
 OUTIssa kirjastokorttinumeroa ei siis tuossa viestissä ole emmekä mielellään sitä sinne laittaisikaan. 
 Voisiko ehdottaa Finnaan semmoista muutosta, että Kirjastokortit-välilehdelle lisättäisiin tilin vanhenemispäivämäärä-sarake? Vaikka kirjastokorttinumero-sarakkeen perään? Tuolloin tuon viestin saaneella asiakkaalla olisi helppo tarkistaa kaikkien liitettyjen korttien pvm yhdellä ”vilkaisulla” ja mennä sen kortin tietoihin samantien tekemään tarvittavat toimenpiteet.
-!finna_kirjastokortit.png!
+
+![finna_kirjastokortit](https://github.com/KohaSuomi/Finna-kehitysehdotukset/assets/33121325/9aef4653-e618-42a6-b2ca-70465d992bf9)
