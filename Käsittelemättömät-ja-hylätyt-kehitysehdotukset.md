@@ -40,7 +40,7 @@ Ehdotus: Huutomerkki näkyy vain silloin, kun asiakkaan maksujen määrä on suu
 
 * Asiakas toivoi, että varaukset voisi järjestää nimekkeen mukaan aakkosiin. Joissakin kimpoissa asiakas voi tehdä rajattoman määrän varauksia, jolloin yksittäisen varauksen löytäminen isosta määrästä voi olla hankalaa. (29.6.2021)
   * 8.10.2021: Kansalliskirjasto selvittelee asiaa. Pitääkö tieto tulla rajapinnan kautta?
-
+* Huomautus 20.10.2023: Varaukset voi järjestää mm. otsikon eli nimekkeen mukaan.
 
 
 * Asiakas toivoi, että sarjojen hakemista ja järjestämistä numerojärjestykseen parannettaisiin/helpotettaisiin. Nyt oikean järjestyksen löytäminen on hankalaa erilaisten pokkari- ja kieliversioiden vuoksi. Toki tähän liittyy kuvailusääntöjen tuomat haasteet, aikojen kuluessa muuttuneet säännöt ja se, että kaikki sarjoiksi mielletyt eivät varsinaisesti ole sarjoja. Pohdittiin, pystyisikö sarjojen järjestämistä helpottamaan esim. sarja-teosavaimella jollain tapaa. (29.6.2021)
