@@ -53,6 +53,7 @@ Ehdotus: Huutomerkki näkyy vain silloin, kun asiakkaan maksujen määrä on suu
 * Tästä on tiketti https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/8
 
 * Varauksen tehtyään voisi nähdä vielä yhteenvedon siitä, mihin varaus on tehty ja mihin kirjastoon nouto on tilattu. Yhteenveto voisi näkyä popup-ikkunassa, jossa muutenkin lukee ”Varauspyyntö onnistui” + linkki varauksiin. Tämä voisi auttaa asiakkaita tarkistamaan vielä sen, että varaus on varmasti tehty siihen kirjastoon, josta haluavat aineiston noutaa. (Vaski 14.3.2022)
+* Tehty tiketti GitHubiin https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/15
 
 * Kenttien 245n ja 245p tiedot olisi hyvä saada näkyville varaus- ja lainatietoihin. Esimerkiksi Suuri Toivelaulukirja -sarjan osien numerot eivät näy varausten ja lainojen tiedoissa. (Vaski 14.3.2022)
 
