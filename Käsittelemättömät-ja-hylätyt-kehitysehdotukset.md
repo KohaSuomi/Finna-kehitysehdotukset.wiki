@@ -12,6 +12,7 @@ Monet kirjastot ovat ratkaisseet asian niin, että Daisy-äänikirjojen tietueen
     * 341 - SAAVUTETTAVUUSSISÄLTÖ
     * (4.5.2021)
     * Keskustellaan vaihtoehdoista Finna-toimiston kanssa.
+* Huomautus 20.10.2023: Finnassa on nykyään oma aineistotyyppi Celia-äänikirjoille, mutta Kohasta se tällä hetkellä puuttuu.
 
 * varauksen voisi perua netissä kun se on noudettavana, jotta välttyisi euron maksulta. Tuli mieleen, että kirjaston henkilökunnan pitäisi saada tuohon liittyen jotenkin tieto varauksen noutohyllystä poistamista ja käsittelyä varten. Asiakkaalle on kerrottu, että noudettavana olevan varauksen perumisesta voi ilmoittaa kirjastoon. Mutta olisihan tuo ehdotettu ihan kätevä ja asiakkaan omatoimisuutta lisäävä ominaisuus. (Katri 23.2.2021)
   * mistä lähtisi ilmoitus henkilökunnalle? Finnasta? Mihin osoitteeseen viesti lähtisi?
