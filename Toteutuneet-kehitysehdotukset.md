@@ -81,3 +81,17 @@
   * Ratkaistu, saisiko varauksetkin?
   * 8.10.2021: Kansalliskirjasto laittaa selvitykseen, saadaanko rajapinnan kautta tieto varausten määrästä.
   * Myös varausten määrä näkyy tammikuussa 2023. Korjautunut jossain vaiheessa.
+
+* Kohassa asiakkaille tallennetut viestit (messages) näkymään asiakkaalle myös Finnassa esim. Omat tiedot –välilehdellä.
+  * Viesti-toimintoa käytetään erilaisiin tiedotteisiin kuten ”kortti jäänyt kirjastoon” ja ”sähköpostiosoite väärä”.
+  * Tästä tiedusteltu ja vastattu, että onnistuu, jos se on Kohan rajapinnasta saatavilla.
+  * https://jira.kansalliskirjasto.fi/browse/ALLI-5495
+  * Viestit ja nyt jo näkyvät huomautukset pitää myös saada huomattavasti paremmin esille Finnassa.
+    !finna_viestit.png!
+  * Tämä on menossa eteenpäin. Varmistettava, että REST-rajapinnasta saadaan kaikki tarvittava tieto lähetettyä. #
+  * 8.10.2021 Toimii uudemmassa Kohan RESTissä. Testataan uudemmassa versiossa.
+  * Huomautus 20.10.2023: Tämä toimii tuotannossa.
+
+
+
+
