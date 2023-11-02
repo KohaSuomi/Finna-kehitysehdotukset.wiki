@@ -108,6 +108,7 @@ Käsittelyhistoria:
 
 * Pitäisi voida valita, haluaako nähdä omissa lainoissa, varauksissa, lainahistoriassa ym. teoslistauksissa kansikuvat vai ei.
 * Nyt kansikuvat vievät hänen mielestänsä liikaa tilaa ja lainoja ei saa nopeasti vilkaistua yhdellä silmäyksellä. Tai kansikuvat pienemmiksi.
+* Tiketti GitHubissa https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/19
 
 ## Keskustelun alla olevat asiat
 
