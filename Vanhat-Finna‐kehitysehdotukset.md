@@ -19,15 +19,6 @@ Käsittelyhistoria:
   * 8.10.2021: Testataan opachiddenitems-järjestelmäasetusta ja keskustellaan Koha-kehittäjien kanssa
   * availability-rajapinta ei huomio, mutta items-rajapinta huomioi.
 
-* Ilmoitus kirjastokortin vanhenemisesta. _UUSI KEHITYSEHDOTUS 15.5.2019_
-  * +Kuvaus Kohassa:+ Asiakkuuden saa vanhenemaan määräajoin ja tästä vanhentumisesta saa lähtemään ennakkoilmoituksen (lähinnä sähköpostina) asiakkaalle.      Kohan verkkokirjastoon tulee ilmoitus kirjastokortin vanhenemisesta. Ensin ennakkoilmoitus ja sitten toisenlainen ilmoitus, että tili on vanhentunut. Järjestelmäasetus (NotifyBorrowerDeparture,) määrittää, kuinka paljon ennakkoon ilmoitus tulee näkyviin.
-  * Vastaava toiminto pitäisi saada myös Finnaan. Kirjautumisen jälkeen tulisi selkeä ilmoitus kirjastokortin lähestyvästä vanhenemisesta. Jo vanhentunut kirjastokortti näkyykin Finnassa. Tämä kehitysehdotus on esitetty myös erillisessä Kohan viestit Finnaan -dokumentissa.
-  * Esimerkki Kohan verkkokirjastosta:
-    !korttivanhentuu.png!
-  * Tiketti: https://tiketti.koha-suomi.fi/issues/4220
-  * *Tilanne ennallaan 19.8.2021*
-  * 8.10.2021 Toiminee uudemman REST-rajapinnan kanssa. Testattava uudessa versiossa.
-
 * Kirjastokorttiin liitetyt Finna-tilit _UUSI KEHITYSEHDOTUS 15.5.2019_
   * Finna-tilistä pitäisi nähdä, jos siihen liittyvä kirjastokortti on liitetty toiseen Finna-tiliin. Tämä on ihan tietosuoja-asia. 
   * Tyypillisesti vanhemmat liittävät lastensa kortit omalle Finna-tililleen. Lapsen tilille kun kirjautuu, ei sieltä näe lainkaan että tämä kortti on liitetty toiseen Finna-tiliin. Kun lapsi kasvaa ja alkaa ehkä itse hoitaa kirjastoasioitaan ei hän välttämättä edes tiedä, että vanhempi on liittänyt hänen korttinsa joskus monta vuotta sitten omaan Finna-tiliinsä ja edelleen näkee esim. kaikki lainat ja maksut. Siksi Finna-tilissä pitäisi olla pysyvä ilmoitus jossain kohtaa (ehkä jossain viesti-osiossa näiden muiden viestien kanssa) niin kauan kuin kortti on liitettynä johonkin toiseen Finna-tiliin. Tämä kehitysehdotus on esitetty myös erillisessä Kohan viestit Finnaan -dokumentissa.
