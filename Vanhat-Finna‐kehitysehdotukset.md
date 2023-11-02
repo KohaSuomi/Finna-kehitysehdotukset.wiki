@@ -74,7 +74,7 @@ Käsittelyhistoria:
   * Ei tarvitsisi selata koko hakutulosta uudestaan.
   * Siirtyy suunnilleen samoille kohdille, mutta ei aina oikean teoksen kohdalle (25.8.2021)
   * 8.10.2021: Kansalliskirjasto laittaa tarkistettavaksi käytettävyyspuolelle.
- * tiketti GitHubissa: https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/17
+  * tiketti GitHubissa: https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/17
 
 * Kohan asiakastiedoissa olevan rajoitteen tieto näkyviin Finnaan
   * esim. ”Kirjastokorttisi on lainauskiellossa. Lasku Oulu 1234/2018.”
