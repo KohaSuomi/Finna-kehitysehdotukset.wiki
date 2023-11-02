@@ -100,5 +100,5 @@
   * Tiketti: https://tiketti.koha-suomi.fi/issues/4220
   * *Tilanne ennallaan 19.8.2021*
   * 8.10.2021 Toiminee uudemman REST-rajapinnan kanssa. Testattava uudessa versiossa.
-  * Huomautus 2.11.2023: Toimii nykyisessä versiossa.
+  * Huomautus 2.11.2023: Toimii tuotannossa.
 
