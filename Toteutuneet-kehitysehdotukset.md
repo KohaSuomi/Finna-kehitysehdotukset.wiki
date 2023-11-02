@@ -92,6 +92,13 @@
   * 8.10.2021 Toimii uudemmassa Kohan RESTissä. Testataan uudemmassa versiossa.
   * Huomautus 20.10.2023: Tämä toimii tuotannossa.
 
-
-
+* Ilmoitus kirjastokortin vanhenemisesta. _UUSI KEHITYSEHDOTUS 15.5.2019_
+  * +Kuvaus Kohassa:+ Asiakkuuden saa vanhenemaan määräajoin ja tästä vanhentumisesta saa lähtemään ennakkoilmoituksen (lähinnä sähköpostina) asiakkaalle.      Kohan verkkokirjastoon tulee ilmoitus kirjastokortin vanhenemisesta. Ensin ennakkoilmoitus ja sitten toisenlainen ilmoitus, että tili on vanhentunut. Järjestelmäasetus (NotifyBorrowerDeparture,) määrittää, kuinka paljon ennakkoon ilmoitus tulee näkyviin.
+  * Vastaava toiminto pitäisi saada myös Finnaan. Kirjautumisen jälkeen tulisi selkeä ilmoitus kirjastokortin lähestyvästä vanhenemisesta. Jo vanhentunut kirjastokortti näkyykin Finnassa. Tämä kehitysehdotus on esitetty myös erillisessä Kohan viestit Finnaan -dokumentissa.
+  * Esimerkki Kohan verkkokirjastosta:
+    !korttivanhentuu.png!
+  * Tiketti: https://tiketti.koha-suomi.fi/issues/4220
+  * *Tilanne ennallaan 19.8.2021*
+  * 8.10.2021 Toiminee uudemman REST-rajapinnan kanssa. Testattava uudessa versiossa.
+  * Huomautus 2.11.2023: Toimii nykyisessä versiossa.
 
