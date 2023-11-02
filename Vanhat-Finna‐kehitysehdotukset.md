@@ -85,6 +85,7 @@ Käsittelyhistoria:
   * Palautteen perusteella asiakas ei aina muista onko jo tehnyt varauksen ko. teokseen. Asiakkaiden varausmäärät voivat olla suuria: kymmenistä jopa sataan.
   * Tiedon olemassaolevasta varauksesta pitää ehkä tulla REST-rajapinnasta. #
   * 8.10.2021 Kansalliskirjasto selvittää, onko rajapinnassa saatavilla tietuesivulla asiakkaan varaustiedot.
+  * Tiketti Githubissa https://github.com/KohaSuomi/Finna-kehitysehdotukset/issues/18
 
 ## Vähiten tärkeät
 
