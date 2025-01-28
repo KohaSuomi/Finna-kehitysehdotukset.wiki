@@ -8,3 +8,5 @@ Finnaan liittyvien kehitysehdotusten käytännöt
 6. Jos menee Koha-Suomen muutoksena, noudatetaan sitten normaalia kehitysehdotuskäytäntöä. Tässä vaiheessa tiketti siirretään [Finna-liitännäisen tietovarantoon](https://github.com/KohaSuomi/koha-plugin-rest-di).
 
 Jos tarve on olemassa olevan toiminnon käyttöönottoa tai virheenkorjausta, kukin kimppa voi hoitaa sen itsenäisesti ilman kehitysehdotusta.
+
+Pidetään puolen vuoden välein priorisointipalaveri. Sen vetäjyys on kiertävä ja mennään kimpoissa etelästä pohjoiseen. Vetäjä valmistelee priorisointipalaverin ja on sen jälkeen yhteydessä Kansalliskirjastoon ja sopii yhteispalaverin.
